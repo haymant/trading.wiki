@@ -27,7 +27,7 @@ During dev, we'd support to run all services in a single dev machine, while data
   - Main database: postgres
   - Admin user: postgres
   - Admin credential: ***
-  - Databases: 
+  - Databases: trading (usr/pwd: trading/trading)
 - Message queue service:
   - ActiveMQ 5.17
   - IP: 192.168.1.150
@@ -35,3 +35,4 @@ During dev, we'd support to run all services in a single dev machine, while data
   - Generic protocol acceptor port: 61616
   - Topics:
   - Queues: 
+
