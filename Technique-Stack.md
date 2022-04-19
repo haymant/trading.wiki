@@ -1,0 +1,8 @@
+- Dev Tools
+  - Language: Open JDK 11
+  - IDE: IntelliJ/eclipse
+  - DB tool: IntelliJ database plugin or DBeaver
+- Backend
+  - Spring boot
+  - ActiveMQ
+  - Postgres
