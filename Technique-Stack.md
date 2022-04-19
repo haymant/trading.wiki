@@ -1,7 +1,10 @@
 - Dev Tools
-  - Language: Open JDK 11
+  - Language: Open JDK 11.0.12
+  - Building: Gradle 7.4.2 (Ubuntu snap version can't find repo by default)
   - IDE: IntelliJ/eclipse
   - DB tool: IntelliJ database plugin or DBeaver
+  - Postgres driver: 42.2.1 (42.2.0 got bug executing Flyway)
+  - Flyway: 8.5.8
 - Backend
   - Spring boot
   - ActiveMQ
