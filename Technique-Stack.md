@@ -13,4 +13,6 @@
 - Frontend
   - nodejs: 18.0.0, managed version by nvm
   - npm: 8.7.0
-  - Component lib: Ant design
+  - yarn: 1.22.18
+  - Component lib: Ant design 4.19.5
+  - Test: Jest
