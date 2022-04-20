@@ -7,5 +7,10 @@
   - Flyway: 8.5.8
 - Backend
   - Spring boot
-  - ActiveMQ
+    - Spring security
+  - RabbitMQ (Spring SCDF is not fully compatible with RabbitMQ out of box)
   - Postgres
+- Frontend
+  - nodejs: 18.0.0, managed version by nvm
+  - npm: 8.7.0
+  - Component lib: Ant design
